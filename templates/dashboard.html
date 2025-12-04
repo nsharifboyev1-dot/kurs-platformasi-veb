@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Kurs Platformasi</title>
+    </head>
+<body>
+    <header>
+        <h1>Assalomu alaykum, {{ username }}!</h1>
+        <nav>
+            <a href="{{ url_for('dashboard') }}">Dashboard</a> |
+            <a href="#">Kurslar</a> |
+            <a href="#">Chat</a> |
+            <a href="{{ url_for('login') }}">Chiqish</a>
+        </nav>
+    </header>
+    
+    <main>
+        <h2>Asosiy Kontent</h2>
+        <p>Bu yerda kurslar ro'yxati, sizning profilingiz ma'lumotlari yoki chat paneli bo'lishi mumkin.</p>
+        
+        </main>
+</body>
+</html>
